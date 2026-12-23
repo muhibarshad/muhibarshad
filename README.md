@@ -1,136 +1,138 @@
-<div align="center">
-
-# 👋 Muhib Arshad
-
-**Full Stack AI Engineer** • Crafting Autonomous Intelligence
-
 <p align="center">
-<a href="https://muhibarshad.xyz/"><img src="https://img.shields.io/badge/🌐_Portfolio-4A90E2?style=for-the-badge"/></a>
-<a href="https://muhibarshad.vercel.app"><img src="https://img.shields.io/badge/📚_Docs-6A5ACD?style=for-the-badge"/></a>
-<a href="https://linkedin.com/in/muhibarshad"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://medium.com/@muhibarshad"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
-<a href="mailto:muhibarshad123@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="./assets/header.svg" alt="Muhib Arshad, AI Engineer building secure, cost-optimized AI agents" width="100%">
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=muhib7353&label=Profile%20views&color=0e75b6&style=flat" alt="muhib7353" />
+<h3 align="center">I build AI agents that do real work: safely, cheaply, and in production.</h3>
 
-</div>
+<p align="center">
+  <a href="https://muhibarshad.xyz/"><img src="https://img.shields.io/badge/Portfolio-0d1b3d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/muhibarshad"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://medium.com/@muhibarshad"><img src="https://img.shields.io/badge/Medium-111111?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="https://muhibarshad.vercel.app"><img src="https://img.shields.io/badge/Docs-2563eb?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Docs"></a>
+  <a href="mailto:muhibarshad123@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
 ---
 
-## ⚡ Quick Intro
+### ⚡ What I build
 
-1+ years building **AI-powered full-stack applications** with agentic workflows. I create intelligent systems using **LangChain**, **LangGraph**, and modern LLM orchestration—where AI agents autonomously handle complex tasks, make decisions, and execute multi-step workflows.
+Most AI demos stop at a chat box. I build the part after that: agents that **plan, retrieve, call tools, check their own work and stay inside a budget**, wrapped in the backend, UI, auth and tracing that make them safe to put in front of real users.
 
-Currently at **Cyberify**, engineering production-grade applications that combine **React/Next.js frontends** with **autonomous AI backends**, voice synthesis, and intelligent automation.
+```yaml
+building:
+  - multi-agent workflows that plan, act and hand off to each other
+  - RAG over crawled docs, files and databases (hybrid search + pgvector)
+  - vision and voice agents streamed live to the browser
+principles:
+  secure:     least-privilege tools, auth on every service, no secrets in code
+  cheap:      cache, route and right-size models so token bills stay small
+  observable: every agent step traced, measured and replayable
+going_deeper: [evals, tool-use reliability, MCP, model routing, ML math]
+based_in: Lahore, Pakistan
+```
+
+### 🧠 How my agents work
+
+```mermaid
+flowchart LR
+    U([User / trigger]) --> P[Planner]
+    P --> R[(Retrieval<br/>pgvector + hybrid search)]
+    P --> T{{Guarded tools<br/>APIs · DB · browser}}
+    R --> A[Act + reason]
+    T --> A
+    A --> C{Check:<br/>guardrails + budget}
+    C -- retry --> P
+    C -- pass --> O([Answer / action])
+    A -. traces .-> L[(Langfuse)]
+```
 
 ---
 
-## 🎯 Core Expertise
+### 🚀 Featured builds
 
 <table>
 <tr>
-<td valign="top" width="33%">
+<td valign="top" width="50%">
 
-### 🤖 AI Orchestration
-- LangChain & LangGraph
-- Multi-agent systems
-- RAG architectures (LlamaIndex)
-- pgvector & Vector databases
-- Hybrid Search (semantic + FTS + RRF)
-- Prompt engineering
+#### [AI Agency OS](https://github.com/muhibarshad/Agentic-Workflows)
+A multi-service AI platform: crawls documentation sites and answers questions over them, plus a vision service that runs **live camera object detection over WebSocket**. Background workers, ticket-based auth and full tracing.
+
+`FastAPI` `LlamaIndex` `pgvector` `Redis/ARQ` `Langfuse` `Next.js`
 
 </td>
-<td valign="top" width="33%">
+<td valign="top" width="50%">
 
-### 🧠 Intelligence Layer
-- OpenAI, Anthropic APIs
-- Vision / VLM (GPT-4o, NVIDIA LocateAnything)
-- Live object detection over WebSocket
-- ElevenLabs voice AI
-- TensorFlow & PyTorch
-- Fine-tuning workflows
-- Model evaluation
+#### [OS Soul](https://github.com/muhibarshad/OS-SOUL)
+Teleports a Linux dev machine to another one. Packages, dotfiles and desktop settings become **content-addressed snapshots synced through git**, secrets sealed in an encrypted vault, with a live dashboard.
+
+`Rust` `Argon2id` `XChaCha20-Poly1305` `WebSocket` `Next.js`
 
 </td>
-<td valign="top" width="33%">
+</tr>
+<tr>
+<td valign="top" width="50%">
 
-### 🏗️ Full-Stack
-- Next.js & React
-- FastAPI & Node.js / NestJS
-- WebSocket streaming
-- TypeScript ecosystem
-- PostgreSQL + pgvector & MongoDB
-- Docker & AWS
+#### [Business Intelligence Agent](https://github.com/muhibarshad/biz-intel-agent)
+Talk to your company database in plain English. The agent **researches companies, embeds them and manages records through tool calls** instead of SQL.
+
+`LangChain` `OpenAI` `PostgreSQL + pgvector` `Prisma` `Zod`
+
+</td>
+<td valign="top" width="50%">
+
+#### [Commerce Engine](https://github.com/muhibarshad/commerce-engine)
+Full-stack store with a visual chart builder, theme engine, **abandoned-cart recovery** and payments through Stripe, JazzCash and EasyPaisa.
+
+`Next.js` `Express` `TypeScript` `Prisma` `PostgreSQL`
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+#### [tafrigh](https://github.com/muhibarshad/tafrigh)
+Reel in, transcript out. Turns Instagram, YouTube, TikTok and X videos into timestamped transcripts **entirely on your own machine**: no API keys, no uploads.
+
+`Whisper` `Ollama` `yt-dlp` `Bash`
+
+</td>
+<td valign="top" width="50%">
+
+#### [Document AI Assistant](https://github.com/muhibarshad/Document-AI-Assistant)
+Chat with your PDFs, Word files and text files. A RAG pipeline that **parses, embeds and retrieves before it answers**.
+
+`LangChain` `OpenAI` `pgvector` `Prisma` `TypeScript`
 
 </td>
 </tr>
 </table>
 
----
+### 🧪 In the lab
 
-## 📈 GitHub Activity
+| Project | What it does |
+|---|---|
+| **Shanakht** | Early warning for fake government websites and scam SMS in Punjab, built on public data: a domain radar, page and SMS checks, and an evidence agent behind a dashboard. |
+| **Saans** | Real-time PM2.5 and AQI forecaster for Lahore and Punjab, with ML models, an agent, an API and a web app. |
+| **Sakina** | An Islamic prayer companion with a backend, a web beta and an Android app. |
+| **Agent Lab** | 20 agentic AI projects in one monorepo, one pattern at a time. |
+| **Impact Lab** | An automated daily research loop that finds a real problem people face and drafts a solution. |
 
-<div align="center">
-  <table>
-    <tr>
-      <td style="padding: 10px;">
-        <img height="150" src="https://github-readme-stats.vercel.app/api?username=muhibarshad&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-      </td>
-      <td style="padding: 10px;">
-        <img height="150" src="https://github-readme-streak-stats.herokuapp.com/?user=muhibarshad&theme=tokyonight&hide_border=false"/>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<div align="center"> 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhibarshad&theme=tokyo-night&hide_border=true" /> 
-</div>
+<sub>Private for now. Ask me for a walkthrough.</sub>
 
 ---
 
-## 🚀 What I'm Building
+### 🛠️ Stack
 
-```typescript
-{
-  current_focus: [
-    "Full-stack AI applications with autonomous agent workflows",
-    "Multi-agent systems (AutoGen, CrewAI) with React frontends",
-    "Production RAG pipelines with LlamaIndex + pgvector",
-    "Voice-enabled AI assistants with ElevenLabs",
-    "End-to-end intelligent automation platforms"
-  ],
-  
-  next_exploration: [
-    "Reinforcement learning for agent decision-making",
-    "Custom LLM fine-tuning",
-    "Edge AI deployment"
-  ]
-}
-```
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,nodejs,fastapi,nextjs,react,postgres,mongodb,redis,docker,aws,vercel,rust,pytorch,tensorflow&perline=15" alt="Python, TypeScript, Node.js, FastAPI, Next.js, React, PostgreSQL, MongoDB, Redis, Docker, AWS, Vercel, Rust, PyTorch, TensorFlow">
+</p>
+
+<p align="center">
+  <b>Agents and LLMs:</b> LangChain · LangGraph · LlamaIndex · OpenAI · Anthropic · Whisper · ElevenLabs · Langfuse
+</p>
 
 ---
 
-## 🎓 Education
-
-**B.S. Software Engineering** - University of the Punjab `2021-2025`  
-**Leadership Training** - Aspire Institute (Harvard Faculty) `2024`
-
----
-
-<div align="center">
-
-### 💬 Let's Connect
-
-Building AI that reasons and acts autonomously. Always open to collaborating on cutting-edge projects.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-muhibarshad-00D9FF?style=for-the-badge)](https://protfolio-muhibarshad.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-muhibarshad123@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhibarshad123@gmail.com)
-
-[![Holopin](https://holopin.me/muhib7353)](https://holopin.io/@muhib7353)
-
----
-
-**"AI that doesn't just respond — it thinks."**
-
-</div>
+<p align="center">
+  <sub>B.S. Software Engineering, University of the Punjab (2021–2025) · Aspire Institute Leadership Training (2024)</sub>
+</p>
